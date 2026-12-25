@@ -17,7 +17,7 @@ nice -n 10. Verification: definition-level φ check of every table
 entry, independent exact Python DP (X≤70,Y≤45), brute force a≤2000,
 negative control, clean-copy run.sh PASS.
 
-Repository: REPO_URL
+Repository: https://github.com/davidbp87-droid/erdos-51-smooth-totient-preimages
 
 Signed: David Balsa <davidbp87@gmail.com>. Publish consent: yes.
 AI disclosure: produced by Muse (Meta), model Muse Spark 1.3, including
